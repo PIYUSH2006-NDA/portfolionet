@@ -24,6 +24,29 @@ export const projects: Project[] = [
     id: 'digifoot', name: 'DigiFoot', category: 'COMPUTER VISION · 3D RECONSTRUCTION', description: 'An AI 3D foot scanning system that reconstructs foot models from smartphone images.', details: ['Developed DigiFoot, an AI-powered 3D foot scanning and analysis application that uses smartphone cameras to generate accurate digital foot models and measurements. The application performs real-time image capture and 3D reconstruction using Computer Vision, OpenCV, Open3D, and Machine Learning techniques for detailed foot analysis. Implemented features such as foot measurement extraction, 3D visualization, AI-based model refinement, and export support for applications in custom footwear, orthopedic analysis, and foot health monitoring. '], technologies: ['Python', 'OpenCV', 'Open3D', 'PyTorch'], image:
       { src: '/images/digifoot.png', alt: 'DigiFoot project preview' }, url: ''
   },
+  {
+    id: 'AgroFarm',
+    name: 'AgroFarm',
+    category: 'AGRITECH · SUPPLY CHAIN · LOGISTICS',
+    description: 'A smart agricultural supply-chain platform for real-time shipment tracking, logistics management, inventory visibility, and market demand insights.',
+    details: [
+      'Developed AgroFarm, an integrated agricultural supply-chain management platform that connects farmers, collection centers, warehouses, transporters, and retailers through a unified system. The platform provides real-time shipment tracking, vehicle and warehouse management, inventory monitoring, interactive map-based logistics, alerts, and demand analytics. It also helps farmers discover nearby markets and understand local and international demand, enabling better decisions for selling and distribution. The architecture is designed to support future AI/ML integration for ETA prediction, demand forecasting, spoilage prediction, and logistics optimization.'
+    ],
+    technologies: [
+      'React',
+      'TypeScript',
+      'Python',
+      'FastAPI',
+      'MongoDB',
+      'Leaflet',
+      'AI/ML'
+    ],
+    image: {
+      src: '/images/agro.png',
+      alt: 'AgroFarm agricultural supply chain platform preview'
+    },
+    url: ''
+  }
 ]
 
 export const certificates: Certificate[] = [
@@ -33,6 +56,9 @@ export const certificates: Certificate[] = [
   { id: 'operating-systems', title: 'Introduction to Operating Systems Specialization', issuer: 'Codio', date: '', description: '', image: { src: '/images/cer4.png', alt: 'Introduction to Operating Systems Specialization certificate' }, url: 'https://www.coursera.org/account/accomplishments/specialization/O8FT9R64KU63' },
   { id: 'cybersecurity', title: 'Foundations of Cybersecurity', issuer: 'Google', date: '', description: '', image: { src: '/images/cer5.png', alt: 'Foundations of Cybersecurity certificate' }, url: 'https://www.coursera.org/account/accomplishments/records/SKAVJTD5T3KF' },
   { id: 'google-agents', title: '5-Day AI Agents Intensive Course with Google', issuer: 'Kaggle', date: '', description: '', image: { src: '/images/cer6.png', alt: '5-Day AI Agents Intensive Course with Google certificate' }, url: 'https://www.kaggle.com/certification/badges/piyushbipinvarule/105' },
+  { id: 'University of Michigan', title: 'Introduction to Data Science in Python', issuer: 'University of Michigan', date: '', description: '', image: { src: '/images/cer7.png', alt: 'Introduction to Data Science in Python certificate' }, url: 'https://www.coursera.org/account/accomplishments/verify/LKLMZ5J792ZJ' },
+  { id: 'AI agents', title: 'Programming with C ++', issuer: 'Simplilearn', date: '', description: '', image: { src: '/images/cer8.png', alt: 'AI agents in Python certificate' }, url: 'https://www.coursera.org/account/accomplishments/verify/WU6O12A18D7F' },
+  { id: 'content writing ', title: 'Content Writing Intern', issuer: 'InAmigos', date: '', description: '', image: { src: '/images/cer9.png', alt: 'content writing intern ' }, url: '' },
 ]
 
 export const activities: Activity[] = [
@@ -48,6 +74,52 @@ export const activities: Activity[] = [
   {
     id: 'techfest', title: 'TechFest — IIT Bombay', category: 'LEARNING · ACHIEVEMENT', location: 'IIT Bombay, Mumbai', date: '', description: ['I recently had the opportunity to attend a TechFest at IIT Bombay, where I explored the fundamentals of Generative AI and gained valuable insights into various AI modules shaping modern technology.', 'The sessions helped me understand how AI models work, how different components come together, and how these technologies can be applied to real-world problem-solving across multiple domains. I’m also excited to share that I won the quiz competition conducted during the event, making the experience even more rewarding. 🏆 This experience strengthened my curiosity and motivation to explore AI and Machine Learning more deeply. I’m grateful for the learning, challenges, and inspiration, and I look forward to applying these insights while continuing to grow in the field of technology. 🚀'], highlights: ['Generative AI', 'AI model fundamentals', 'Quiz competition winner'],
     images: [{ src: '/images/tech1.png', alt: 'TechFest IIT Bombay photo 1' }, { src: '/images/tech2.png', alt: 'TechFest IIT Bombay photo 2' }, { src: '/images/tech3.png', alt: 'TechFest IIT Bombay photo 3' }]
+  },
+  {
+    id: 'field-visit',
+    title: 'Educational Field Visit — PCU x Vidya Pratishthan',
+    category: 'EDUCATIONAL · EXPLORATION',
+    location: 'Baramati, India',
+    date: '',
+    description: [
+      'An educational field visit organized by Pimpri Chinchwad University (PCU), Pune, to Vidya Pratishthan, Baramati.',
+      'The visit provided an opportunity to step beyond the classroom and explore how emerging technologies are being studied and applied in real-world environments. We explored advanced facilities including AI, Machine Learning and Data Science labs, an NLP Lab, Drone Lab, 3D Printing Lab, Data Center, and Quantum Computing facilities. The experience helped us connect our academic learning with practical applications while gaining a broader perspective on the technologies shaping the future. It was an informative, inspiring, and memorable learning experience that encouraged us to Learn, Explore, Experience, and Innovate.'
+    ],
+    highlights: [
+      'AI, ML & Data Science',
+      'NLP & Drone Labs',
+      '3D Printing',
+      'Data Center',
+      'Quantum Computing'
+    ],
+    images: [
+      { src: '/images/b1.jpg', alt: 'Educational field visit at Vidya Pratishthan, Baramati' },
+      { src: '/images/b2.jpg', alt: 'PCU educational field visit photo' },
+      { src: '/images/b3.jpg', alt: 'Students exploring advanced technology facilities' }
+    ]
+  },
+  {
+    id: 'hack2ignite',
+    title: 'Hack2Ignite — AgroFarm',
+    category: 'HACKATHON · AGRITECH',
+    location: 'Pune , India',
+    date: '',
+    description: [
+      'Participated in Hack2Ignite, where our team developed AgroFarm, a real-time agricultural supply chain tracking and logistics optimization platform.',
+      'The hackathon gave us the opportunity to work on a real-world agricultural challenge and transform the problem statement into a practical technology solution. We focused on shipment management, vehicle management, warehouse management, role-based dashboards, map-based shipment tracking, simulated real-time movement, and operational alerts. The experience challenged us to work under time constraints, collaborate as a team, make technical decisions, and continuously improve our solution based on feedback. Although we could not achieve the final result we hoped for, the experience gave us valuable lessons in problem-solving, teamwork, product development, and building technology for real-world challenges.'
+    ],
+    highlights: [
+      'AgroFarm',
+      'Supply Chain Tracking',
+      'Logistics Optimization',
+      'Real-Time Shipment Tracking',
+      'Team Collaboration'
+    ],
+    images: [
+      { src: '/images/h2i1.jpg', alt: 'AgroFarm project at Hack2Ignite' },
+      { src: '/images/h2i2.png', alt: 'Hack2Ignite team and project presentation' },
+      { src: '/images/h2i3.png', alt: 'AgroFarm hackathon experience' }
+    ]
   },
 ]
 
