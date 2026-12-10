@@ -166,7 +166,7 @@ export function PortfolioSections() {
             </div>
           </div>
 
-          <a className="text-link" href="/resume.pdf" download>
+          <a className="text-link" href="/images/resume.pdf" download>
             Download resume
             <Download size={17} />
           </a>
@@ -503,7 +503,7 @@ export function PortfolioSections() {
 
           <a
             className="text-link"
-            href="/resume.pdf"
+            href="/images/resume.pdf"
             download
           >
             Download resume
